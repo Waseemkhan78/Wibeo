@@ -1,0 +1,12 @@
+{
+  "name": "Wibeo",
+  "short_name": "Wibeo",
+  "description": "Web design, development and practical AI automation.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080a08",
+  "theme_color": "#080a08",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
